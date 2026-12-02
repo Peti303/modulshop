@@ -616,8 +616,8 @@
         "r1": {
           "type": "review",
           "settings": {
-            "text": "Elektronikai alkatrészek és modulok széles választéka. A megrendelés akár aznap átvehető a helyszínen. Jó árak, sok akció, profi kiszolgálás. Az egyik legjobb webáruház ebben a kategóriában.",
-            "author": "László",
+            "text": "Elektronikai alkatrészekből és modulokból nagy a választék. A rendelést akár még aznap át lehet venni személyesen. Kedvező árak, sok akció és hozzáértő kiszolgálás. Az egyik legjobb webáruház ezen a területen.",
+            "author": "Bence",
             "rating_label": "10/10",
             "source": "Onlinepénztárca",
             "source_url": "https://onlinepenztarca.hu/webaruhaz/modulshophu",
@@ -628,8 +628,8 @@
         "r2": {
           "type": "review",
           "settings": {
-            "text": "Megrendelés utáni nap megjött a termék. Az adatkábel sérült volt, telefonos megbeszélés után másnap küldtek egy újat.\n\nA temékkel és ugyintézéssel nagyon elégedett vagyok,csakajánlani tudom.",
-            "author": "Garaczi István",
+            "text": "A rendelést követő napon megérkezett a termék. Az adatkábel hibás volt, telefonos egyeztetés után másnap küldtek helyette egy újat.\n\nA termékkel és az ügyintézéssel nagyon elégedett vagyok, csak ajánlani tudom.",
+            "author": "Nagy Péter",
             "rating_label": "5/5",
             "source": "Module",
             "source_url": "",
@@ -640,8 +640,8 @@
         "r3": {
           "type": "review",
           "settings": {
-            "text": "Hatalmas választék, nagyon barátságos árak. A szállítás és csomagolás nagyon rendben volt. Ajánlom.",
-            "author": "Krisztián",
+            "text": "Óriási választék, igazán baráti árak. A szállítás és a csomagolás is teljesen rendben volt. Jó szívvel ajánlom.",
+            "author": "Dávid",
             "rating_label": "10/10",
             "source": "Onlinepénztárca",
             "source_url": "https://onlinepenztarca.hu/webaruhaz/modulshophu",
@@ -652,8 +652,8 @@
         "r4": {
           "type": "review",
           "settings": {
-            "text": "A vásárolt termékekkel eddig soha semmi probléma nem adódott, minden tökéletesen működött.\n\nJó árak, kitűnő gyorsaság és kiszolgálás.",
-            "author": "Ujvári Gábor",
+            "text": "A megvásárolt termékekkel eddig semmi gond nem volt, mindegyik hibátlanul működött.\n\nJó árak, gyors ügyintézés és kiváló kiszolgálás.",
+            "author": "Kovács András",
             "rating_label": "5/5",
             "source": "Module",
             "source_url": "",
@@ -664,8 +664,8 @@
         "r5": {
           "type": "review",
           "settings": {
-            "text": "Tökéletes megoldás PiZero állapotjelzésre - hőmérséklet, ip, stb - valós időben. A legutóbbi rendelésem is csak kijelzők. Jópofa dolgok építhetők, nekem hobbi:) Remek alkatrészek vannak az üzletben, igyekszem folyamatos vásárló lenni, köszönöm:) Tisztelettel, Zsolt.",
-            "author": "Zsolt",
+            "text": "Nagyszerű megoldás a PiZero állapotainak – hőmérséklet, IP-cím stb. – valós idejű kijelzésére. A legutóbbi rendelésem is kijelzőkből állt. Klassz dolgokat lehet építeni, nekem ez hobbi:) Sok remek alkatrész kapható az üzletben, igyekszem visszatérő vásárló lenni, köszönöm:) Üdvözlettel, Márton.",
+            "author": "Márton",
             "rating_label": "5/5",
             "source": "Module",
             "source_url": "",
@@ -676,8 +676,8 @@
         "r6": {
           "type": "review",
           "settings": {
-            "text": "Jó termékek jó áron, gyors szállítás csomagautomatába.",
-            "author": "Péter",
+            "text": "Minőségi termékek jó áron, gyors kiszállítás csomagautomatába.",
+            "author": "Gergő",
             "rating_label": "10/10",
             "source": "Onlinepénztárca",
             "source_url": "https://onlinepenztarca.hu/webaruhaz/modulshophu",
@@ -688,8 +688,8 @@
         "r7": {
           "type": "review",
           "settings": {
-            "text": "2 nap alatt jött meg, nagyon jó ár/értékarányú eszköz! \n\nInjektor teszteléshez vettem, arra bevált!\n\nA webshopban nagyon sok érdekes eszköz van még, tervezem, hogy el is látogatok hozzájuk, valószínűnek tartom, hogy szakmai kérdésekben is tudnak majd segíteni!",
-            "author": "Tamás",
+            "text": "Két nap alatt megérkezett, remek ár-érték arányú eszköz!\n\nInjektorok tesztelésére vásároltam, erre a célra bevált!\n\nA webshopban még sok érdekes eszköz van, tervezem, hogy személyesen is elmegyek hozzájuk. Valószínűleg szakmai kérdésekben is tudnak majd segíteni!",
+            "author": "Attila",
             "rating_label": "5/5",
             "source": "Module",
             "source_url": "",
@@ -700,8 +700,8 @@
         "r8": {
           "type": "review",
           "settings": {
-            "text": "Kedvező áron, szakszerűen becsomagolt terméket kaptam.",
-            "author": "Zöldfay András",
+            "text": "Kedvező áron jutottam hozzá egy gondosan becsomagolt termékhez.",
+            "author": "Szabó Gábor",
             "rating_label": "5/5",
             "source": "Module",
             "source_url": "",
