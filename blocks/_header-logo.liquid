@@ -1,3 +1,4 @@
+{%- assign ms_brand = settings.ms_brand_name | default: shop.name -%}
 {% liquid
   assign block_settings = block.settings
   assign use_inverse_logo = false
@@ -18,7 +19,7 @@
     endif
   endif
 
-  assign alt_text_fallback = 'accessibility.home_logo_alt' | t: store_name: shop.name
+  assign alt_text_fallback = 'accessibility.home_logo_alt' | t: store_name: ms_brand
 %}
 
 {% comment %}
@@ -64,7 +65,7 @@
       class: 'header-logo__image',
       height: settings.logo_height,
       alt_text_fallback: alt_text_fallback,
-      text_fallback: shop.name,
+      text_fallback: ms_brand,
       style: logo_style
     %}
     {%- endif -%}
@@ -80,7 +81,7 @@
         class: 'header-logo__image',
         height: settings.logo_height,
         alt_text_fallback: alt_text_fallback,
-        text_fallback: shop.name,
+        text_fallback: ms_brand,
         style: inverse_logo_style
       %}
     </span>

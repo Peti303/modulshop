@@ -1,6 +1,7 @@
+{%- assign ms_brand = settings.ms_brand_name | default: shop.name -%}
 {%- comment -%} Module – page title band (breadcrumb, eyebrow, title, intro) {%- endcomment -%}
 {%- liquid
-  assign title = section.settings.title | default: page.title | default: shop.name
+  assign title = section.settings.title | default: page.title | default: ms_brand
   assign crumb = page.title | default: title
 -%}
 <section
