@@ -56,9 +56,8 @@
     data-testid="header-logo"
   >
     {%- if settings.logo == blank -%}
-      {%- comment -%} Modulshop: built-in brand logo with a dark-mode variant {%- endcomment -%}
-      <img src="{{ 'ms-logo.png' | asset_url }}" alt="{{ shop.name | escape }}" width="510" height="112" class="ms-header-logo ms-logo-light" fetchpriority="high">
-      <img src="{{ 'ms-logo-dark.png' | asset_url }}" alt="{{ shop.name | escape }}" width="510" height="112" class="ms-header-logo ms-logo-dark">
+      {%- comment -%} Module: text wordmark instead of an image logo {%- endcomment -%}
+      <span class="ms-wordmark ms-wordmark--header">Module</span>
     {%- else -%}
     {% render 'image',
       image: settings.logo,
