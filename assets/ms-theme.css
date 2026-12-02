@@ -228,7 +228,8 @@ h1, h2, h3, .h1, .h2, .h3 {
   font-size: 28px;
   letter-spacing: -0.03em;
   line-height: 1;
-  color: currentColor;
+  /* Same green as highlighted links (light) / buttons (dark) */
+  color: var(--ms-link);
   white-space: nowrap;
 }
 @media (max-width: 749px) {
@@ -450,7 +451,11 @@ html.ms-theme-fade *::after {
   ms-theme-toggle.ms-theme-toggle--header { display: none; }
 }
 .ms-drawer-theme { padding: 12px 0 8px; margin-bottom: 8px; border-bottom: 1px solid var(--ms-border); }
-.ms-wordmark--header { font-size: 30px; color: var(--ms-text); }
+.ms-wordmark--header { font-size: 30px; }
+/* Footer is dark in both modes: the lime of the highlighted buttons */
+.ms-footer .ms-wordmark { color: var(--ms-cta); }
+/* Logo block (e.g. password page) falls back to the brand name as text */
+.logo-block .jumbo-text-line { color: var(--ms-link); }
 @media (max-width: 749px) {
   .ms-wordmark--header { font-size: 25px; }
 }
