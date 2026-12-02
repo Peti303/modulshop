@@ -24,7 +24,7 @@
           "type": "product",
           "settings": {
             "title": "ESP32-C3 mini fejlesztőpanel, Wi-Fi, BLE 5.0, USB-C",
-            "sku": "MD-1029",
+            "sku": "MD-1102",
             "price": "1 990 Ft",
             "link": "/products/esp32-c3-mini-fejlesztopanel",
             "asset_image": "ms-cat-esp32.webp"
@@ -34,7 +34,7 @@
           "type": "product",
           "settings": {
             "title": "UNO R3 kompatibilis panel, ATmega328P, USB-C",
-            "sku": "MD-1014",
+            "sku": "MD-1101",
             "price": "2 490 Ft",
             "link": "/products/uno-r3-kompatibilis-panel",
             "asset_image": "ms-cat-mikrovezerlok.webp"
@@ -44,7 +44,7 @@
           "type": "product",
           "settings": {
             "title": "XH-M577 sztereó erősítőmodul, 2 × 80 W",
-            "sku": "MD-5046",
+            "sku": "MD-5501",
             "price": "2 690 Ft",
             "link": "/products/xh-m577-sztereo-erositomodul",
             "asset_image": "ms-cat-erositok.webp"
@@ -54,7 +54,7 @@
           "type": "product",
           "settings": {
             "title": "DT-830B digitális multiméter",
-            "sku": "MD-8001",
+            "sku": "MD-8801",
             "price": "1 790 Ft",
             "link": "/products/dt-830b-digitalis-multimeter",
             "asset_image": "ms-cat-muszerek.webp"
