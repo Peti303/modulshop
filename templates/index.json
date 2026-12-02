@@ -11,21 +11,15 @@
   "sections": {
     "ms_hero": {
       "type": "ms-hero",
-      "settings": {
-        "title": "Ami a projektedhez kell, raktáron van.",
-        "text": "Több mint ezer alkatrész azonnal vihető a budapesti raktárból. Délelőtt 10-ig rendelve még ma átadjuk a futárnak, vám és plusz adó nélkül.",
-        "button_label": "Kategóriák böngészése",
-        "button_link": "/collections",
-        "button2_label": "Iskoláknak és cégeknek",
-        "button2_link": "/pages/iskolaknak-es-cegeknek"
-      },
       "blocks": {
         "p1": {
           "type": "product",
           "settings": {
+            "product": "",
             "title": "ESP32-C3 Szuper mini, WiFi, BT 5.0, usb-C",
             "sku": "1-2-29",
             "price": "1 900 Ft",
+            "stock": "",
             "link": "/products/esp32-c3-szuper-mini-wifi-bt-50-usb-c",
             "asset_image": "ms-cat-esp32.webp"
           }
@@ -33,9 +27,11 @@
         "p2": {
           "type": "product",
           "settings": {
+            "product": "",
             "title": "Uno R3 – ATmega328P – Arduino kompatibilis, usb-C",
             "sku": "1-1-27",
             "price": "2 500 Ft",
+            "stock": "",
             "link": "/products/uno-r3-atmega328p-arduino-kompatibilis-usb-c",
             "asset_image": "ms-cat-mikrovezerlok.webp"
           }
@@ -43,9 +39,11 @@
         "p3": {
           "type": "product",
           "settings": {
+            "product": "",
             "title": "XH-M577 sztereó erősítőmodul 2×80 W, 24 V",
             "sku": "5-1-46",
             "price": "2 600 Ft",
+            "stock": "",
             "link": "/products/xh-m577-sztereo-erositomodul-280w-24-v-hangszinszabalyzassal",
             "asset_image": "ms-cat-erositok.webp"
           }
@@ -53,9 +51,11 @@
         "p4": {
           "type": "product",
           "settings": {
+            "product": "",
             "title": "Multiméter DT-830B",
             "sku": "8-1-1",
             "price": "1 800 Ft",
+            "stock": "",
             "link": "/products/multimeter-dt-830b",
             "asset_image": "ms-cat-muszerek.webp"
           }
@@ -106,38 +106,52 @@
         "c3",
         "c4",
         "c5"
-      ]
+      ],
+      "settings": {
+        "title": "Ami a projektedhez kell, raktáron van.",
+        "text": "Több mint ezer alkatrész azonnal vihető a budapesti raktárból. Délelőtt 10-ig rendelve még ma átadjuk a futárnak, vám és plusz adó nélkül.",
+        "button_label": "Kategóriák böngészése",
+        "button_link": "/collections",
+        "button2_label": "Iskoláknak és cégeknek",
+        "button2_link": "/pages/iskolaknak-es-cegeknek",
+        "chips_label": "Gyorskeresés:",
+        "interval": 5,
+        "slide_button": "Megnézem"
+      }
     },
     "ms_usp": {
       "type": "ms-usp",
-      "settings": {},
       "blocks": {
         "u1": {
           "type": "usp",
           "settings": {
             "title": "Aznapi feladás",
-            "text": "10:00-ig leadott rendelésnél"
+            "text": "10:00-ig leadott rendelésnél",
+            "link": ""
           }
         },
         "u2": {
           "type": "usp",
           "settings": {
             "title": "30 nap visszaküldés",
-            "text": "kérdés nélkül"
+            "text": "kérdés nélkül",
+            "link": ""
           }
         },
         "u3": {
           "type": "usp",
           "settings": {
             "title": "1 év garancia",
-            "text": "minden termékre"
+            "text": "minden termékre",
+            "link": ""
           }
         },
         "u4": {
           "type": "usp",
           "settings": {
             "title": "Magyar raktár",
-            "text": "nincs vám, nincs plusz adó"
+            "text": "nincs vám, nincs plusz adó",
+            "link": ""
           }
         },
         "u5": {
@@ -155,20 +169,16 @@
         "u3",
         "u4",
         "u5"
-      ]
+      ],
+      "settings": {}
     },
     "ms_categories": {
       "type": "ms-categories",
-      "settings": {
-        "link": "/collections",
-        "eyebrow": "",
-        "title": "Mit építesz ma?",
-        "link_label": "Összes kategória"
-      },
       "blocks": {
         "k1": {
           "type": "category",
           "settings": {
+            "collection": "",
             "title": "Mikrovezérlők, alaplapok",
             "subtitle": "Arduino, ESP32, Raspberry Pi",
             "link": "/collections/mikrovezerlok-alaplapok",
@@ -178,6 +188,7 @@
         "k2": {
           "type": "category",
           "settings": {
+            "collection": "",
             "title": "Szenzor modulok",
             "subtitle": "Hőmérséklet, mozgás, RFID",
             "link": "/collections/szenzor-modulok",
@@ -187,6 +198,7 @@
         "k3": {
           "type": "category",
           "settings": {
+            "collection": "",
             "title": "Egyéb modulok",
             "subtitle": "Relék, motorvezérlők, kommunikáció",
             "link": "/collections/egyeb-modulok",
@@ -196,6 +208,7 @@
         "k4": {
           "type": "category",
           "settings": {
+            "collection": "",
             "title": "Erősítők, végfokok",
             "subtitle": "Hi-Fi, Bluetooth, 2.1",
             "link": "/collections/erositok-vegfokok",
@@ -205,6 +218,7 @@
         "k5": {
           "type": "category",
           "settings": {
+            "collection": "",
             "title": "LCD-k, kijelzők",
             "subtitle": "OLED, TFT, karakteres",
             "link": "/collections/lcd-k-kijelzok",
@@ -214,6 +228,7 @@
         "k6": {
           "type": "category",
           "settings": {
+            "collection": "",
             "title": "BMS-ek, 18650 akkuk",
             "subtitle": "Cellák, töltők, védelem",
             "link": "/collections/bms-ek-18650-akkuk",
@@ -223,6 +238,7 @@
         "k7": {
           "type": "category",
           "settings": {
+            "collection": "",
             "title": "DC, AC konverterek",
             "subtitle": "Tápegységek, step-up/down",
             "link": "/collections/dc-ac-konverterek",
@@ -232,6 +248,7 @@
         "k8": {
           "type": "category",
           "settings": {
+            "collection": "",
             "title": "Műszerek",
             "subtitle": "Multiméterek, termosztátok",
             "link": "/collections/muszerek",
@@ -241,6 +258,7 @@
         "k9": {
           "type": "category",
           "settings": {
+            "collection": "",
             "title": "Elektronika",
             "subtitle": "Ellenállások, kondenzátorok",
             "link": "/collections/elektronika",
@@ -250,6 +268,7 @@
         "k10": {
           "type": "category",
           "settings": {
+            "collection": "",
             "title": "D.I.Y. készletek",
             "subtitle": "Forrasztókészletek, kitek",
             "link": "/collections/diy-keszletek",
@@ -259,6 +278,7 @@
         "k11": {
           "type": "category",
           "settings": {
+            "collection": "",
             "title": "Szerszámok",
             "subtitle": "Forrasztás, szerelés",
             "link": "/collections/szerszamok",
@@ -268,6 +288,7 @@
         "k12": {
           "type": "category",
           "settings": {
+            "collection": "",
             "title": "LED világítás",
             "subtitle": "Panelek, szalagok, COB",
             "link": "/collections/led-vilagitas",
@@ -288,179 +309,13 @@
         "k10",
         "k11",
         "k12"
-      ]
-    },
-    "ms_reviews": {
-      "type": "ms-testimonials",
+      ],
       "settings": {
-        "title": "Akik már rendeltek",
-        "limit": 3
-      },
-      "blocks": {
-        "sum2": {
-          "type": "summary",
-          "settings": {
-            "score": "9,6/10",
-            "label": "447 értékelés az Onlinepénztárcán",
-            "url": "https://onlinepenztarca.hu/webaruhaz/modulshophu"
-          }
-        },
-        "sum1": {
-          "type": "summary",
-          "settings": {
-            "score": "4,62/5",
-            "label": "311 termékvélemény a modulshop.hu-n"
-          }
-        },
-        "r1": {
-          "type": "review",
-          "settings": {
-            "text": "Elektronikai alkatrészek és modulok széles választéka. A megrendelés akár aznap átvehető a helyszínen. Jó árak, sok akció, profi kiszolgálás. Az egyik legjobb webáruház ebben a kategóriában.",
-            "author": "László",
-            "rating_label": "10/10",
-            "source": "Onlinepénztárca",
-            "source_url": "https://onlinepenztarca.hu/webaruhaz/modulshophu",
-            "date": "2026. 07. 13.",
-            "verified": false
-          }
-        },
-        "r2": {
-          "type": "review",
-          "settings": {
-            "text": "Megrendelés utáni nap megjött a termék. Az adatkábel sérült volt, telefonos megbeszélés után másnap küldtek egy újat.\n\nA temékkel és ugyintézéssel nagyon elégedett vagyok,csakajánlani tudom.",
-            "author": "Garaczi István",
-            "rating_label": "5/5",
-            "source": "modulshop.hu",
-            "source_url": "https://modulshop.hu/ada-p1-meter-okos-mero-villanyorahoz-ada12-15-cm-rj12-adatkabel",
-            "date": "2026. 02. 18.",
-            "verified": true
-          }
-        },
-        "r3": {
-          "type": "review",
-          "settings": {
-            "text": "Hatalmas választék, nagyon barátságos árak. A szállítás és csomagolás nagyon rendben volt. Ajánlom.",
-            "author": "Krisztián",
-            "rating_label": "10/10",
-            "source": "Onlinepénztárca",
-            "source_url": "https://onlinepenztarca.hu/webaruhaz/modulshophu",
-            "date": "2026. 07. 21.",
-            "verified": false
-          }
-        },
-        "r4": {
-          "type": "review",
-          "settings": {
-            "text": "A modulshop-on vásárolt termékekkel eddig soha semmi probléma nem adódott, minden tökéletesen működött.\n\nJó árak, kitűnő gyorsaság és kiszolgálás.",
-            "author": "Ujvári Gábor",
-            "rating_label": "5/5",
-            "source": "modulshop.hu",
-            "source_url": "https://modulshop.hu/650nm-5mw-piros-lezermodul-pont-uveglencses-fokuszalhato-2618",
-            "date": "2026. 04. 21.",
-            "verified": false
-          }
-        },
-        "r5": {
-          "type": "review",
-          "settings": {
-            "text": "Tökéletes megoldás PiZero állapotjelzésre - hőmérséklet, ip, stb - valós időben. A legutóbbi rendelésem is csak kijelzők. Jópofa dolgok építhetők, nekem hobbi:) Remek alkatrészek vannak a Modulshopban, igyekszem folyamatos vásárló lenni, köszönöm:) Tisztelettel, Zsolt.",
-            "author": "Zsolt",
-            "rating_label": "5/5",
-            "source": "modulshop.hu",
-            "source_url": "https://modulshop.hu/225-os-szines-ips-kijelzo-spi-st7789-ic",
-            "date": "2025. 11. 10.",
-            "verified": true
-          }
-        },
-        "r6": {
-          "type": "review",
-          "settings": {
-            "text": "Jó termékek jó áron, gyors szállítás csomagautomatába.",
-            "author": "Péter",
-            "rating_label": "10/10",
-            "source": "Onlinepénztárca",
-            "source_url": "https://onlinepenztarca.hu/webaruhaz/modulshophu",
-            "date": "2026. 08. 19.",
-            "verified": false
-          }
-        },
-        "r7": {
-          "type": "review",
-          "settings": {
-            "text": "2 nap alatt jött meg, nagyon jó ár/értékarányú eszköz! \n\nInjektor teszteléshez vettem, arra bevált!\n\nA webshopban nagyon sok érdekes eszköz van még, tervezem, hogy el is látogatok hozzájuk, valószínűnek tartom, hogy szakmai kérdésekben is tudnak majd segíteni!",
-            "author": "Tamás",
-            "rating_label": "5/5",
-            "source": "modulshop.hu",
-            "source_url": "https://modulshop.hu/zk-pp2k-pwm-impulzusgenerator-motorlampa-30v-8a-1473",
-            "date": "2025. 11. 22.",
-            "verified": false
-          }
-        },
-        "r8": {
-          "type": "review",
-          "settings": {
-            "text": "Kedvező áron, szakszerűen becsomagolt terméket kaptam.",
-            "author": "Zöldfay András",
-            "rating_label": "5/5",
-            "source": "modulshop.hu",
-            "source_url": "https://modulshop.hu/uno-r3-atmega328p-arduino-kompatibilis-usb-c",
-            "date": "2023. 11. 26.",
-            "verified": true
-          }
-        }
-      },
-      "block_order": [
-        "sum2",
-        "sum1",
-        "r1",
-        "r2",
-        "r3",
-        "r4",
-        "r5",
-        "r6",
-        "r7",
-        "r8"
-      ]
-    },
-    "ms_store": {
-      "type": "ms-store-info",
-      "settings": {
-        "title": "Személyes átvétel Budapesten",
-        "address": "<p>1078 Budapest, Nefelejcs utca 43.</p><p>Bejárat a Marek József utca felől, fehér ajtó, szuterén.</p>",
-        "text": "<p>Csak online leadott rendelést tudunk kiadni. Rendeld meg, és akár még aznap átveheted.</p>",
-        "button_label": "Kapcsolat és térkép",
-        "button_link": "/pages/kapcsolat",
-        "b2b_title": "Iskolának, szakkörnek, cégnek rendelsz?",
-        "b2b_text": "Mennyiségi kedvezmény és előrendelés. Küldd el a cikkszámlistát, és összeállítjuk a rendelést.",
-        "b2b_button": "Ajánlatot kérek",
-        "b2b_link": "/pages/iskolaknak-es-cegeknek"
-      },
-      "blocks": {
-        "h1": {
-          "type": "hours",
-          "settings": {
-            "days": "Hétfő–péntek",
-            "hours": "8:00–18:00"
-          }
-        },
-        "h2": {
-          "type": "hours",
-          "settings": {
-            "days": "Szombat–vasárnap",
-            "hours": "10:00–16:00"
-          }
-        }
-      },
-      "block_order": [
-        "h1",
-        "h2"
-      ]
-    },
-    "ms_newsletter": {
-      "type": "ms-newsletter",
-      "settings": {
-        "button": "Feliratkozom",
-        "title": "Új modulok és akciók, havonta néhány levélben"
+        "eyebrow": "",
+        "title": "Mit építesz ma?",
+        "link_label": "Összes kategória",
+        "link": "/collections",
+        "surface": false
       }
     },
     "product_list_fa6P9H": {
@@ -486,11 +341,13 @@
             "height": "fit",
             "custom_height": 100,
             "background_media": "none",
+            "background_color": "",
             "video_position": "cover",
             "background_image_position": "cover",
             "border": "none",
             "border_width": 1,
             "border_opacity": 100,
+            "border_color": "",
             "border_radius": 0,
             "padding-block-start": 0,
             "padding-block-end": 0,
@@ -513,6 +370,7 @@
                 "letter_spacing": "normal",
                 "case": "none",
                 "wrap": "pretty",
+                "text_color": "",
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
@@ -530,6 +388,10 @@
                 "label": "Összes termék",
                 "open_in_new_tab": false,
                 "style_class": "button-unstyled",
+                "custom_button_background": "{{ settings.color_palette.foreground }}",
+                "custom_button_text": "{{ settings.color_palette.background }}",
+                "custom_button_border": "{{ settings.color_palette.background }}",
+                "link_text_color": "",
                 "width": "fit-content",
                 "custom_width": 100,
                 "width_mobile": "fit-content",
@@ -549,9 +411,11 @@
           "static": true,
           "settings": {
             "product_card_gap": 8,
+            "background_color": "",
             "border": "none",
             "border_width": 1,
             "border_opacity": 100,
+            "border_color": "",
             "border_radius": 0,
             "padding-block-start": 0,
             "padding-block-end": 0,
@@ -567,11 +431,24 @@
                 "border": "none",
                 "border_width": 1,
                 "border_opacity": 100,
+                "border_color": "",
                 "border_radius": 0,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "ms_stock": {
+              "type": "ms-stock",
+              "settings": {
+                "threshold": 8,
+                "text_ok": "[db] db raktáron",
+                "text_low": "Utolsó [db] db",
+                "text_in": "Raktáron",
+                "text_off": "Elfogyott",
+                "show_sku": true
               },
               "blocks": {}
             },
@@ -589,6 +466,7 @@
                 "letter_spacing": "normal",
                 "case": "none",
                 "wrap": "pretty",
+                "text_color": "",
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
@@ -614,16 +492,13 @@
                 "line_height": "normal",
                 "letter_spacing": "normal",
                 "case": "none",
+                "text_color": "",
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
               },
               "blocks": {}
-            },
-            "ms_stock": {
-              "type": "ms-stock",
-              "settings": {}
             }
           },
           "block_order": [
@@ -650,22 +525,21 @@
         "section_width": "page-width",
         "horizontal_alignment": "flex-start",
         "gap": 36,
+        "background_color": "",
         "padding-block-start": 88,
         "padding-block-end": 24
       }
     },
     "ms_bundle": {
       "type": "ms-bundle",
-      "settings": {
-        "total_text": "4 500 Ft",
-        "button_link": "/collections/all"
-      },
       "blocks": {
         "i1": {
           "type": "item",
           "settings": {
+            "product": "",
             "title": "ESP32-C3 Szuper mini, WiFi, BT 5.0, usb-C",
             "price": "1 900 Ft",
+            "stock": "",
             "link": "/products/esp32-c3-szuper-mini-wifi-bt-50-usb-c",
             "asset_image": "ms-cat-esp32.webp"
           }
@@ -673,8 +547,10 @@
         "i2": {
           "type": "item",
           "settings": {
+            "product": "",
             "title": "DHT11 hőmérséklet- és páratartalom-érzékelő modul",
             "price": "650 Ft",
+            "stock": "",
             "link": "/products/dht11-homerseklet-es-paratartalom-erzekelo-modul",
             "asset_image": "ms-cat-szenzorok.webp"
           }
@@ -682,8 +558,10 @@
         "i3": {
           "type": "item",
           "settings": {
+            "product": "",
             "title": "0,96\" OLED kijelző, fehér, 128×64, I2C",
             "price": "1 250 Ft",
+            "stock": "",
             "link": "/products/096-oled-kijelzokek-12864-i2c-986",
             "asset_image": "ms-cat-oled.webp"
           }
@@ -691,8 +569,10 @@
         "i4": {
           "type": "item",
           "settings": {
+            "product": "",
             "title": "Próbapanel jumper vezetékek, 65 db",
             "price": "700 Ft",
+            "stock": "",
             "link": "/products/probapanelbreadboard-jumper-vezetekek-65-db",
             "asset_image": "ms-prod-jumper.webp"
           }
@@ -703,7 +583,196 @@
         "i2",
         "i3",
         "i4"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "Projektből kosár",
+        "title": "Wi-Fi-s hőmérő kijelzővel",
+        "text": "Négy alkatrész, egy kattintás. Minden darab külön is megvehető.",
+        "button_label": "Mind a kosárba",
+        "fallback_label": "Megnézem a termékeket",
+        "button_link": "/collections/all",
+        "total_text": "4 500 Ft"
+      }
+    },
+    "ms_reviews": {
+      "type": "ms-testimonials",
+      "blocks": {
+        "sum2": {
+          "type": "summary",
+          "settings": {
+            "score": "9,6/10",
+            "label": "447 értékelés az Onlinepénztárcán",
+            "url": "https://onlinepenztarca.hu/webaruhaz/modulshophu"
+          }
+        },
+        "sum1": {
+          "type": "summary",
+          "settings": {
+            "score": "4,62/5",
+            "label": "311 termékvélemény",
+            "url": ""
+          }
+        },
+        "r1": {
+          "type": "review",
+          "settings": {
+            "text": "Elektronikai alkatrészek és modulok széles választéka. A megrendelés akár aznap átvehető a helyszínen. Jó árak, sok akció, profi kiszolgálás. Az egyik legjobb webáruház ebben a kategóriában.",
+            "author": "László",
+            "rating_label": "10/10",
+            "source": "Onlinepénztárca",
+            "source_url": "https://onlinepenztarca.hu/webaruhaz/modulshophu",
+            "date": "2026. 07. 13.",
+            "verified": false
+          }
+        },
+        "r2": {
+          "type": "review",
+          "settings": {
+            "text": "Megrendelés utáni nap megjött a termék. Az adatkábel sérült volt, telefonos megbeszélés után másnap küldtek egy újat.\n\nA temékkel és ugyintézéssel nagyon elégedett vagyok,csakajánlani tudom.",
+            "author": "Garaczi István",
+            "rating_label": "5/5",
+            "source": "Module",
+            "source_url": "",
+            "date": "2026. 02. 18.",
+            "verified": true
+          }
+        },
+        "r3": {
+          "type": "review",
+          "settings": {
+            "text": "Hatalmas választék, nagyon barátságos árak. A szállítás és csomagolás nagyon rendben volt. Ajánlom.",
+            "author": "Krisztián",
+            "rating_label": "10/10",
+            "source": "Onlinepénztárca",
+            "source_url": "https://onlinepenztarca.hu/webaruhaz/modulshophu",
+            "date": "2026. 07. 21.",
+            "verified": false
+          }
+        },
+        "r4": {
+          "type": "review",
+          "settings": {
+            "text": "A vásárolt termékekkel eddig soha semmi probléma nem adódott, minden tökéletesen működött.\n\nJó árak, kitűnő gyorsaság és kiszolgálás.",
+            "author": "Ujvári Gábor",
+            "rating_label": "5/5",
+            "source": "Module",
+            "source_url": "",
+            "date": "2026. 04. 21.",
+            "verified": false
+          }
+        },
+        "r5": {
+          "type": "review",
+          "settings": {
+            "text": "Tökéletes megoldás PiZero állapotjelzésre - hőmérséklet, ip, stb - valós időben. A legutóbbi rendelésem is csak kijelzők. Jópofa dolgok építhetők, nekem hobbi:) Remek alkatrészek vannak az üzletben, igyekszem folyamatos vásárló lenni, köszönöm:) Tisztelettel, Zsolt.",
+            "author": "Zsolt",
+            "rating_label": "5/5",
+            "source": "Module",
+            "source_url": "",
+            "date": "2025. 11. 10.",
+            "verified": true
+          }
+        },
+        "r6": {
+          "type": "review",
+          "settings": {
+            "text": "Jó termékek jó áron, gyors szállítás csomagautomatába.",
+            "author": "Péter",
+            "rating_label": "10/10",
+            "source": "Onlinepénztárca",
+            "source_url": "https://onlinepenztarca.hu/webaruhaz/modulshophu",
+            "date": "2026. 08. 19.",
+            "verified": false
+          }
+        },
+        "r7": {
+          "type": "review",
+          "settings": {
+            "text": "2 nap alatt jött meg, nagyon jó ár/értékarányú eszköz! \n\nInjektor teszteléshez vettem, arra bevált!\n\nA webshopban nagyon sok érdekes eszköz van még, tervezem, hogy el is látogatok hozzájuk, valószínűnek tartom, hogy szakmai kérdésekben is tudnak majd segíteni!",
+            "author": "Tamás",
+            "rating_label": "5/5",
+            "source": "Module",
+            "source_url": "",
+            "date": "2025. 11. 22.",
+            "verified": false
+          }
+        },
+        "r8": {
+          "type": "review",
+          "settings": {
+            "text": "Kedvező áron, szakszerűen becsomagolt terméket kaptam.",
+            "author": "Zöldfay András",
+            "rating_label": "5/5",
+            "source": "Module",
+            "source_url": "",
+            "date": "2023. 11. 26.",
+            "verified": true
+          }
+        }
+      },
+      "block_order": [
+        "sum2",
+        "sum1",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8"
+      ],
+      "settings": {
+        "title": "Akik már rendeltek",
+        "text": "",
+        "limit": 3
+      }
+    },
+    "ms_store": {
+      "type": "ms-store-info",
+      "blocks": {
+        "h1": {
+          "type": "hours",
+          "settings": {
+            "days": "Hétfő–péntek",
+            "hours": "8:00–18:00"
+          }
+        },
+        "h2": {
+          "type": "hours",
+          "settings": {
+            "days": "Szombat–vasárnap",
+            "hours": "10:00–16:00"
+          }
+        }
+      },
+      "block_order": [
+        "h1",
+        "h2"
+      ],
+      "settings": {
+        "title": "Személyes átvétel Budapesten",
+        "address": "",
+        "text": "<p>Csak online leadott rendelést tudunk kiadni. Rendeld meg, és akár még aznap átveheted.</p>",
+        "button_label": "Kapcsolat és térkép",
+        "button_link": "/pages/kapcsolat",
+        "b2b_title": "Iskolának, szakkörnek, cégnek rendelsz?",
+        "b2b_text": "Mennyiségi kedvezmény és előrendelés. Küldd el a cikkszámlistát, és összeállítjuk a rendelést.",
+        "b2b_button": "Ajánlatot kérek",
+        "b2b_link": "/pages/iskolaknak-es-cegeknek",
+        "b2b_button2": "",
+        "b2b_link2": ""
+      }
+    },
+    "ms_newsletter": {
+      "type": "ms-newsletter",
+      "settings": {
+        "title": "Új modulok és akciók, havonta néhány levélben",
+        "text": "<p>Értesülj elsőként az újdonságokról és az akciókról.</p>",
+        "button": "Feliratkozom",
+        "success": "Köszönjük, sikeresen feliratkoztál!",
+        "legal": "<p>A feliratkozással elfogadod az <a href=\"/policies/privacy-policy\">adatkezelési tájékoztatót</a>. Bármikor leiratkozhatsz.</p>"
+      }
     }
   },
   "order": [
