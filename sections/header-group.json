@@ -113,7 +113,7 @@
       "type": "ms-searchbar",
       "settings": {
         "placeholder": "Mit keresel?",
-        "examples": "ESP32-C3|1-2-29|relé modul 5V|OLED kijelző I2C|18650 akku|multiméter",
+        "examples": "ESP32-C3|MD-1102|relé modul 5V|OLED kijelző I2C|18650 akku|multiméter",
         "button_label": "Keresés",
         "show_nav": false,
         "menu": "main-menu",
