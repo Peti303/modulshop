@@ -11,6 +11,19 @@
   "type": "header",
   "name": "t:names.header",
   "sections": {
+    "ms_topbar": {
+      "type": "ms-topbar",
+      "settings": {
+        "cutoff": "10:00",
+        "days": "1,2,3,4,5",
+        "live_before": "Ha",
+        "live_after": "belül rendelsz, még ma átadjuk a futárnak.",
+        "late_text": "A délelőtt 10 óráig leadott rendelést még aznap átadjuk a futárnak.",
+        "link_label": "Személyes átvétel Budapesten",
+        "link": "/pages/szallitas-es-fizetes",
+        "phone": ""
+      }
+    },
     "header_section": {
       "type": "header",
       "blocks": {
@@ -29,6 +42,9 @@
           "static": true,
           "settings": {
             "menu": "main-menu",
+            "ms_category_menu": true,
+            "background_color": "{{ settings.color_palette.background }}",
+            "text_color": "",
             "type_font_primary_size": "0.875rem",
             "menu_font_style": "inverse",
             "type_font_primary_link": "body",
@@ -38,9 +54,12 @@
             "featured_collections_aspect_ratio": "16 / 9",
             "image_border_radius": 0,
             "navigation_bar": false,
+            "background_color_navigation_bar": "{{ settings.color_palette.background }}",
+            "text_color_navigation_bar": "",
             "drawer_accordion": false,
             "drawer_accordion_expand_first": false,
-            "drawer_dividers": false
+            "drawer_dividers": false,
+            "drawer_divider_color": ""
           },
           "blocks": {}
         }
@@ -49,6 +68,7 @@
         "logo_position": "left",
         "menu_position": "left",
         "menu_row": "top",
+        "customer_account_menu": "customer-account-main-menu",
         "show_search": false,
         "search_position": "right",
         "search_row": "top",
@@ -64,22 +84,45 @@
         "enable_sticky_header": "always",
         "divider_width": 0,
         "divider_size": "page-width",
+        "divider_color": "",
         "border_width": 0,
+        "bottom_border_color": "",
+        "actions_display_style": "icon",
+        "actions_font_size": "0.875rem",
+        "actions_font": "body",
+        "actions_text_case": "none",
+        "background_color_top": "",
+        "text_color_top": "",
+        "background_color_bottom": "",
+        "text_color_bottom": "",
+        "bubble_style": "default",
+        "bubble_background_color": "",
+        "bubble_text_color": "",
         "enable_transparent_header_home": false,
+        "home_inverse_logo": false,
+        "text_color_transparent_home": "",
         "enable_transparent_header_product": false,
-        "enable_transparent_header_collection": false
-      }
-    },
-    "ms_topbar": {
-      "type": "ms-topbar",
-      "settings": {
-        "link": "/pages/szallitas-es-fizetes"
+        "product_inverse_logo": false,
+        "text_color_transparent_product": "",
+        "enable_transparent_header_collection": false,
+        "collection_inverse_logo": false,
+        "text_color_transparent_collection": ""
       }
     },
     "ms_searchbar": {
       "type": "ms-searchbar",
       "settings": {
-        "all_link": "/collections"
+        "placeholder": "Mit keresel?",
+        "examples": "ESP32-C3|1-2-29|relé modul 5V|OLED kijelző I2C|18650 akku|multiméter",
+        "button_label": "Keresés",
+        "show_nav": false,
+        "menu": "main-menu",
+        "use_children": true,
+        "nav_label": "Kategóriák",
+        "all_label": "Összes kategória",
+        "mega_all_label": "Minden termék",
+        "all_link": "/collections",
+        "hide_header_menu": false
       }
     }
   },

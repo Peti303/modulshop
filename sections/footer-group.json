@@ -13,7 +13,22 @@
   "sections": {
     "ms_footer": {
       "type": "ms-footer",
-      "settings": {}
+      "settings": {
+        "text": "<p>Elektronikai alkatrészek, modulok és kiegészítők webáruháza. Magyarországi raktárról, gyors kiszállítással.</p>",
+        "phone": "",
+        "email": "",
+        "address": "",
+        "facebook": "",
+        "youtube": "",
+        "instagram": "",
+        "menu_1_title": "Vásárlás",
+        "menu_1": "",
+        "menu_2_title": "Információk",
+        "menu_2": "",
+        "menu_3_title": "Jogi információk",
+        "menu_3": "",
+        "legal_name": "Module"
+      }
     }
   },
   "order": [
