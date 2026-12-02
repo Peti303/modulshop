@@ -1,3 +1,4 @@
+{%- assign ms_brand = settings.ms_brand_name | default: shop.name -%}
 {% liquid
   assign block_settings = block.settings
   assign use_inverse_logo = false
@@ -18,7 +19,7 @@
     endif
   endif
 
-  assign alt_text_fallback = 'accessibility.home_logo_alt' | t: store_name: shop.name
+  assign alt_text_fallback = 'accessibility.home_logo_alt' | t: store_name: ms_brand
 %}
 
 {% comment %}
@@ -56,16 +57,15 @@
     data-testid="header-logo"
   >
     {%- if settings.logo == blank -%}
-      {%- comment -%} Modulshop: built-in brand logo with a dark-mode variant {%- endcomment -%}
-      <img src="{{ 'ms-logo.png' | asset_url }}" alt="{{ shop.name | escape }}" width="510" height="112" class="ms-header-logo ms-logo-light" fetchpriority="high">
-      <img src="{{ 'ms-logo-dark.png' | asset_url }}" alt="{{ shop.name | escape }}" width="510" height="112" class="ms-header-logo ms-logo-dark">
+      {%- comment -%} Module: text wordmark instead of an image logo {%- endcomment -%}
+      <span class="ms-wordmark ms-wordmark--header">Module</span>
     {%- else -%}
     {% render 'image',
       image: settings.logo,
       class: 'header-logo__image',
       height: settings.logo_height,
       alt_text_fallback: alt_text_fallback,
-      text_fallback: shop.name,
+      text_fallback: ms_brand,
       style: logo_style
     %}
     {%- endif -%}
@@ -81,7 +81,7 @@
         class: 'header-logo__image',
         height: settings.logo_height,
         alt_text_fallback: alt_text_fallback,
-        text_fallback: shop.name,
+        text_fallback: ms_brand,
         style: inverse_logo_style
       %}
     </span>

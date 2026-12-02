@@ -1,5 +1,5 @@
 {%- comment -%}
-  Modulshop – FAQ accordion
+  Module – FAQ accordion
   - "Kérdés" blocks, optionally grouped by "Csoportcím" blocks.
   - Without question blocks the page's own content is used: every <h3> becomes a question.
   - Outputs FAQPage structured data.
@@ -96,6 +96,7 @@
           {%- if section.settings.cta_text != blank -%}
             <div class="ms-faqs__cta-text">{{ section.settings.cta_text }}</div>
           {%- endif -%}
+          {%- if section.settings.phone != blank or section.settings.email != blank -%}
           <ul class="ms-faqs__contact" role="list">
             {%- if section.settings.phone != blank -%}
               <li>{% render 'ms-icon', name: 'phone', size: 18 %}<a href="tel:{{ tel }}">{{ section.settings.phone | escape }}</a></li>
@@ -104,6 +105,7 @@
               <li>{% render 'ms-icon', name: 'mail', size: 18 %}<a href="mailto:{{ section.settings.email }}">{{ section.settings.email | escape }}</a></li>
             {%- endif -%}
           </ul>
+          {%- endif -%}
           {%- if section.settings.button_label != blank -%}
             <a class="ms-btn ms-btn--primary ms-faqs__btn" href="{{ section.settings.button_link | default: '#' }}">
               {{- section.settings.button_label | escape -}}
@@ -321,9 +323,9 @@
     { "type": "header", "content": "Kapcsolat-kártya" },
     { "type": "checkbox", "id": "show_cta", "label": "Kapcsolat-kártya megjelenítése", "default": true },
     { "type": "text", "id": "cta_title", "label": "Kártya címe", "default": "Nem találod a választ?" },
-    { "type": "richtext", "id": "cta_text", "label": "Kártya szövege", "default": "<p>Írj vagy telefonálj nekünk, szívesen segítünk.</p>" },
-    { "type": "text", "id": "phone", "label": "Telefon", "default": "+36 70 944 7641" },
-    { "type": "text", "id": "email", "label": "E-mail", "default": "info@modulshop.hu" },
+    { "type": "richtext", "id": "cta_text", "label": "Kártya szövege", "default": "<p>Írj nekünk a kapcsolati űrlapon, szívesen segítünk.</p>" },
+    { "type": "text", "id": "phone", "label": "Telefon" },
+    { "type": "text", "id": "email", "label": "E-mail" },
     { "type": "text", "id": "button_label", "label": "Gomb felirata", "default": "Kapcsolat" },
     { "type": "text", "id": "button_link", "label": "Gomb linkje", "default": "/pages/kapcsolat", "info": "Pl. /pages/kapcsolat vagy teljes webcím" }
   ],

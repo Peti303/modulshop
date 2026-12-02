@@ -2119,8 +2119,15 @@
     ]
   },
   {
-    "name": "Modulshop",
+    "name": "Module",
     "settings": [
+      {
+        "type": "text",
+        "id": "ms_brand_name",
+        "label": "Márkanév",
+        "info": "A fejlécben, a böngészőfül címében és a megosztási előnézetben megjelenő név. Ha üres, a bolt Shopify-ban beállított neve látszik.",
+        "default": "Module"
+      },
       {
         "type": "header",
         "content": "Szállítás"

@@ -1,3 +1,4 @@
+{%- assign ms_brand = settings.ms_brand_name | default: shop.name -%}
 {% doc %}
   Renders all meta tags for the page including Open Graph, Twitter Cards, and SEO tags.
 
@@ -19,10 +20,10 @@
 >
 
 {%- liquid
-  assign og_title = page_title | default: shop.name
+  assign og_title = page_title | default: ms_brand
   assign og_url = canonical_url | default: request.origin
   assign og_type = 'website'
-  assign og_description = page_description | default: shop.description | default: shop.name
+  assign og_description = page_description | default: shop.description | default: ms_brand
 
   if request.page_type == 'product'
     assign og_type = 'product'
@@ -35,7 +36,7 @@
 
 <meta
   property="og:site_name"
-  content="{{ shop.name }}"
+  content="{{ ms_brand }}"
 >
 <meta
   property="og:url"
@@ -107,7 +108,7 @@
   {{ page_title }}
   {%- if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif -%}
   {%- if current_page != 1 %} &ndash; Page {{ current_page }}{% endif -%}
-  {%- unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless -%}
+  {%- unless page_title contains ms_brand %} &ndash; {{ ms_brand }}{% endunless -%}
 </title>
 
 <link

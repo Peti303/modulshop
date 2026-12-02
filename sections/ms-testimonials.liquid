@@ -1,4 +1,4 @@
-{%- comment -%} Modulshop – valódi vélemények: összesítő + rács (nem körhinta) {%- endcomment -%}
+{%- comment -%} Module – vásárlói vélemények: összesítő + rács (nem körhinta) {%- endcomment -%}
 {%- liquid
   assign s = section.settings
   assign summaries = section.blocks | where: 'type', 'summary'
@@ -44,7 +44,6 @@
                 {%- else -%}
                   {{ r.source | escape }}
                 {%- endif -%}
-                {%- if r.verified %} · igazolt vásárlás{% endif -%}
                 {%- if r.date != blank %} · {{ r.date | escape }}{% endif -%}
               </span>
             </span>
@@ -156,8 +155,8 @@
       "name": "Értékelés-összesítő",
       "limit": 3,
       "settings": [
-        { "type": "text", "id": "score", "label": "Pontszám", "info": "Az első összesítő nagy számként jelenik meg. Pl. 9,6/10", "default": "9,6/10" },
-        { "type": "text", "id": "label", "label": "Felirat", "default": "447 értékelés az Onlinepénztárcán" },
+        { "type": "text", "id": "score", "label": "Pontszám", "info": "Az első összesítő nagy számként jelenik meg. Pl. 4,8/5", "default": "4,8/5" },
+        { "type": "text", "id": "label", "label": "Felirat", "default": "238 vásárlói értékelés" },
         { "type": "text", "id": "url", "label": "Forrás linkje" }
       ]
     },
@@ -165,13 +164,12 @@
       "type": "review",
       "name": "Vélemény",
       "settings": [
-        { "type": "textarea", "id": "text", "label": "Vélemény (szó szerint)" },
+        { "type": "textarea", "id": "text", "label": "Vélemény" },
         { "type": "text", "id": "author", "label": "Szerző" },
         { "type": "text", "id": "rating_label", "label": "Értékelés", "info": "Pl. 10/10 vagy 5/5", "default": "5/5" },
         { "type": "text", "id": "source", "label": "Forrás neve" },
         { "type": "text", "id": "source_url", "label": "Forrás linkje" },
-        { "type": "text", "id": "date", "label": "Dátum" },
-        { "type": "checkbox", "id": "verified", "label": "Igazolt vásárlás", "default": false }
+        { "type": "text", "id": "date", "label": "Dátum" }
       ]
     }
   ],

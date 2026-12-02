@@ -1,15 +1,16 @@
 {%- comment -%}
-  Modulshop footer. Menus come from Online Store → Navigation; until they exist,
+  Module footer. Menus come from Online Store → Navigation; until they exist,
   the built-in fallback links (matching docs/import/pages.md handles) are shown.
 {%- endcomment -%}
 <footer class="ms-footer">
   <div class="ms-container">
     <div class="ms-footer__top">
       <div class="ms-footer__brand">
-        <a href="{{ routes.root_url }}" class="ms-footer__logo" aria-label="{{ shop.name | escape }} – főoldal">
-          <img src="{{ 'ms-logo-dark.png' | asset_url }}" alt="{{ shop.name | escape }}" width="510" height="112" loading="lazy">
+        <a href="{{ routes.root_url }}" class="ms-footer__logo" aria-label="Module – főoldal">
+          <span class="ms-wordmark">Module</span>
         </a>
         {%- if section.settings.text != blank -%}<div class="ms-footer__text">{{ section.settings.text }}</div>{%- endif -%}
+        {%- if section.settings.phone != blank or section.settings.email != blank or section.settings.address != blank -%}
         <ul class="ms-footer__contact" role="list">
           {%- if section.settings.phone != blank -%}
             <li>{% render 'ms-icon', name: 'phone', size: 18 %}<a href="tel:{{ section.settings.phone | remove: ' ' }}">{{ section.settings.phone }}</a></li>
@@ -21,6 +22,8 @@
             <li>{% render 'ms-icon', name: 'pin', size: 18 %}<span>{{ section.settings.address }}</span></li>
           {%- endif -%}
         </ul>
+        {%- endif -%}
+        {%- if section.settings.facebook != blank or section.settings.youtube != blank or section.settings.instagram != blank -%}
         <div class="ms-footer__social">
           {%- if section.settings.facebook != blank -%}
             <a href="{{ section.settings.facebook }}" target="_blank" rel="noopener" aria-label="Facebook">
@@ -38,6 +41,7 @@
             </a>
           {%- endif -%}
         </div>
+        {%- endif -%}
       </div>
 
       {%- liquid
@@ -95,7 +99,7 @@
     </div>
 
     <div class="ms-footer__bottom">
-      <p>© {{ 'now' | date: '%Y' }} {{ section.settings.legal_name | default: shop.name }} · Minden jog fenntartva</p>
+      <p>© {{ 'now' | date: '%Y' }} {{ section.settings.legal_name | default: 'Module' }} · Minden jog fenntartva</p>
       <div class="ms-footer__bottom-right">
         {% render 'ms-theme-toggle', label: true %}
       </div>
@@ -128,10 +132,9 @@
     gap: 32px;
     padding-bottom: 40px;
   }
-  .ms-footer__logo img {
-    height: 36px;
-    width: auto;
-    filter: none !important;
+  .ms-footer a.ms-footer__logo {
+    display: inline-block;
+    color: #fff;
   }
   .ms-footer__text {
     margin: 16px 0 20px;
@@ -318,11 +321,11 @@
   "class": "ms-footer-section",
   "settings": [
     { "type": "richtext", "id": "text", "label": "Rövid bemutatkozás", "default": "<p>Elektronikai alkatrészek, modulok és kiegészítők webáruháza. Magyarországi raktárról, gyors kiszállítással.</p>" },
-    { "type": "text", "id": "phone", "label": "Telefon", "default": "+36 70 944 7641" },
-    { "type": "text", "id": "email", "label": "E-mail", "default": "info@modulshop.hu" },
-    { "type": "richtext", "id": "address", "label": "Átvételi pont", "default": "<p>1078 Budapest, Nefelejcs utca 43.</p>" },
-    { "type": "text", "id": "facebook", "label": "Facebook link", "default": "https://www.facebook.com/NovakiJozsef/" },
-    { "type": "text", "id": "youtube", "label": "YouTube link", "default": "https://www.youtube.com/@Modulshop" },
+    { "type": "text", "id": "phone", "label": "Telefon" },
+    { "type": "text", "id": "email", "label": "E-mail" },
+    { "type": "richtext", "id": "address", "label": "Átvételi pont", "default": "<p>1075 Budapest, Minta utca 12.</p>" },
+    { "type": "text", "id": "facebook", "label": "Facebook link" },
+    { "type": "text", "id": "youtube", "label": "YouTube link" },
     { "type": "text", "id": "instagram", "label": "Instagram link" },
     { "type": "text", "id": "menu_1_title", "label": "1. oszlop címe", "default": "Vásárlás" },
     { "type": "link_list", "id": "menu_1", "label": "1. oszlop menüje" },
@@ -330,7 +333,7 @@
     { "type": "link_list", "id": "menu_2", "label": "2. oszlop menüje" },
     { "type": "text", "id": "menu_3_title", "label": "3. oszlop címe", "default": "Jogi információk" },
     { "type": "link_list", "id": "menu_3", "label": "3. oszlop menüje" },
-    { "type": "text", "id": "legal_name", "label": "Cégnév a copyright sorban", "default": "Modulshop – Nováki József e.v." }
+    { "type": "text", "id": "legal_name", "label": "Név a copyright sorban", "default": "Module" }
   ],
   "presets": [{ "name": "MS · lábléc" }]
 }

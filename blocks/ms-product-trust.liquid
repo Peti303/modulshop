@@ -1,5 +1,5 @@
 {%- comment -%}
-  Modulshop – termékoldal: mikor adjuk fel, mennyibe kerül a szállítás, garancia
+  Module – termékoldal: mikor adjuk fel, mennyibe kerül a szállítás, garancia
 {%- endcomment -%}
 {%- liquid
   assign product = closest.product
@@ -110,12 +110,12 @@
     { "type": "text", "id": "dispatch_title", "label": "Határidő után: kiemelt szöveg", "default": "Raktáron." },
     { "type": "text", "id": "dispatch_text", "label": "Határidő után: szöveg", "default": "A 10 óráig leadott rendelést még aznap átadjuk a futárnak." },
     { "type": "header", "content": "Szállítási díjak" },
-    { "type": "textarea", "id": "ship_rows", "label": "Sorok", "info": "Soronként egy mód; a díjat függőleges vonal után írd. Pl. Csomagautomata · Foxpost, MPL | 1 250 Ft", "default": "Csomagautomata · Foxpost, MPL | 1 250 Ft\nHázhoz szállítás · MPL | 1 700 Ft\nSzemélyes átvétel · Budapest | akár még ma" },
+    { "type": "textarea", "id": "ship_rows", "label": "Sorok", "info": "Soronként egy mód; a díjat függőleges vonal után írd. Pl. Csomagautomata · Foxpost, MPL | 1 190 Ft", "default": "Csomagautomata · Foxpost, MPL | 1 190 Ft\nHázhoz szállítás · MPL | 1 590 Ft\nSzemélyes átvétel · Budapest | akár még ma" },
     { "type": "number", "id": "free_shipping_threshold", "label": "Ingyenes szállítás értékhatára (Ft, 0 = kikapcsolva)", "default": 0 },
     { "type": "header", "content": "Garancia és fizetés" },
     { "type": "text", "id": "pickup_text", "label": "Személyes átvétel szöveg" },
     { "type": "text", "id": "return_text", "label": "Garancia szöveg", "default": "30 nap visszaküldés, 1 év garancia" },
-    { "type": "text", "id": "payment_text", "label": "Fizetési módok", "default": "Barion bankkártya, utánvét, átutalás" },
+    { "type": "text", "id": "payment_text", "label": "Fizetési módok", "default": "Bankkártya, utánvét, átutalás" },
     { "type": "checkbox", "id": "show_sku", "label": "Cikkszám megjelenítése", "default": false }
   ],
   "presets": [{ "name": "MS · szállítás, garancia" }]

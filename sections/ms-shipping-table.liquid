@@ -1,5 +1,5 @@
 {%- comment -%}
-  Modulshop – shipping methods and prices
+  Module – shipping methods and prices
   Blocks: "Szállítási mód" (group heading + icon) followed by its "Díj" rows (carrier, price, note).
 {%- endcomment -%}
 {%- liquid
@@ -229,14 +229,14 @@
       "type": "richtext",
       "id": "pickup_text",
       "label": "Szöveg",
-      "default": "<p>1078 Budapest, Nefelejcs utca 43. (Bejárat a Marek József utca felől.)</p>"
+      "default": "<p>1075 Budapest, Minta utca 12.</p>"
     },
     { "type": "header", "content": "Egyéb" },
     {
       "type": "checkbox",
       "id": "show_free_shipping",
       "label": "Ingyenes szállítás értékhatárának kiírása",
-      "info": "Az értékhatár a Téma beállításai › Modulshop menüpontban adható meg.",
+      "info": "Az értékhatár a Téma beállításai › Module menüpontban adható meg.",
       "default": false
     },
     { "type": "richtext", "id": "footnote", "label": "Lábjegyzet" }
@@ -268,7 +268,7 @@
       "name": "Díj",
       "settings": [
         { "type": "text", "id": "carrier", "label": "Szolgáltató" },
-        { "type": "text", "id": "price", "label": "Díj", "info": "Pl. 1250 Ft" },
+        { "type": "text", "id": "price", "label": "Díj", "info": "Pl. 1190 Ft" },
         { "type": "text", "id": "note", "label": "Megjegyzés" }
       ]
     }

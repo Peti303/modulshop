@@ -15,7 +15,7 @@
         "link_1": {
           "type": "link",
           "settings": {
-            "label": "Mikrovezérlők, alaplapok",
+            "label": "Mikrovezérlők",
             "link": "/collections/mikrovezerlok-alaplapok"
           }
         },
@@ -29,7 +29,7 @@
         "link_3": {
           "type": "link",
           "settings": {
-            "label": "Szenzor modulok",
+            "label": "Szenzorok",
             "link": "/collections/szenzor-modulok"
           }
         },
@@ -43,28 +43,28 @@
         "link_5": {
           "type": "link",
           "settings": {
-            "label": "LCD-k, kijelzők",
+            "label": "Kijelzők",
             "link": "/collections/lcd-k-kijelzok"
           }
         },
         "link_6": {
           "type": "link",
           "settings": {
-            "label": "Erősítők, végfokok",
+            "label": "Erősítők",
             "link": "/collections/erositok-vegfokok"
           }
         },
         "link_7": {
           "type": "link",
           "settings": {
-            "label": "BMS-ek, 18650 akkuk",
+            "label": "Akkuk és BMS",
             "link": "/collections/bms-ek-18650-akkuk"
           }
         },
         "link_8": {
           "type": "link",
           "settings": {
-            "label": "DC, AC konverterek",
+            "label": "Tápegységek, átalakítók",
             "link": "/collections/dc-ac-konverterek"
           }
         },
@@ -78,7 +78,7 @@
         "link_10": {
           "type": "link",
           "settings": {
-            "label": "D.I.Y. készletek",
+            "label": "DIY készletek",
             "link": "/collections/diy-keszletek"
           }
         }

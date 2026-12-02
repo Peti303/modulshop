@@ -29,9 +29,9 @@
         "compact_top": false,
         "show_card": true,
         "card_title": "Kérdésed van?",
-        "card_text": "<p>Írj vagy telefonálj nekünk, szívesen segítünk.</p>",
-        "phone": "+36 70 944 7641",
-        "email": "info@modulshop.hu",
+        "card_text": "<p>Írj nekünk a kapcsolati űrlapon, szívesen segítünk.</p>",
+        "phone": "",
+        "email": "",
         "button_label": "Kapcsolat",
         "button_link": "/pages/kapcsolat"
       }

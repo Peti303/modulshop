@@ -1,4 +1,4 @@
-{%- comment -%} Modulshop – call-to-action band (title, text, up to two buttons, optional contact line) {%- endcomment -%}
+{%- comment -%} Module – call-to-action band (title, text, up to two buttons, optional contact line) {%- endcomment -%}
 {%- assign tel = section.settings.phone | remove: ' ' | remove: '/' | remove: '-' -%}
 <section class="ms-section ms-cta-band" aria-labelledby="ms-cta-{{ section.id }}">
   <div class="ms-container">
@@ -137,10 +137,10 @@
     { "type": "text", "id": "eyebrow", "label": "Felső címke" },
     { "type": "text", "id": "title", "label": "Cím", "default": "Kérdésed van?" },
     { "type": "richtext", "id": "text", "label": "Szöveg" },
-    { "type": "text", "id": "phone", "label": "Telefon", "default": "+36 70 944 7641" },
-    { "type": "text", "id": "email", "label": "E-mail", "default": "info@modulshop.hu" },
+    { "type": "text", "id": "phone", "label": "Telefon" },
+    { "type": "text", "id": "email", "label": "E-mail" },
     { "type": "text", "id": "button_label", "label": "Gomb felirata", "default": "Kapcsolat" },
-    { "type": "text", "id": "button_link", "label": "Gomb linkje", "default": "/pages/kapcsolat", "info": "Pl. /pages/kapcsolat, mailto: vagy teljes webcím" },
+    { "type": "text", "id": "button_link", "label": "Gomb linkje", "default": "/pages/kapcsolat", "info": "Pl. /pages/kapcsolat vagy teljes webcím" },
     { "type": "text", "id": "button2_label", "label": "2. gomb felirata" },
     { "type": "text", "id": "button2_link", "label": "2. gomb linkje" }
   ],

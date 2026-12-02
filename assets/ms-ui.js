@@ -1,5 +1,5 @@
 /**
- * Modulshop – light/dark mode switch.
+ * Module – light/dark mode switch.
  * Switches html[data-theme] with a circular "reveal" animation that grows from the
  * clicked switch (View Transitions API), falling back to a soft colour cross-fade.
  */

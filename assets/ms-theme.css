@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Modulshop – „Feszültség alatt" dizájnrendszer (grafit + foszforzöld)
+   Module – „Feszültség alatt" dizájnrendszer (grafit + foszforzöld)
    - Tokenek (--ms-*) világos és sötét módban
    - A Horizon saját változóinak felülírása mindkét módban
    - Közös építőelemek az ms-* szekciókhoz, mozgás
@@ -222,9 +222,19 @@ h1, h2, h3, .h1, .h2, .h3 {
   outline-offset: 2px;
 }
 
-.ms-logo-dark { display: none; }
-html[data-theme='dark'] .ms-logo-light { display: none; }
-html[data-theme='dark'] .ms-logo-dark { display: inline-block; }
+.ms-wordmark {
+  font-family: var(--ms-font-display);
+  font-weight: 800;
+  font-size: 28px;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  /* Same green as highlighted links (light) / buttons (dark) */
+  color: var(--ms-link);
+  white-space: nowrap;
+}
+@media (max-width: 749px) {
+  .ms-wordmark { font-size: 24px; }
+}
 
 /* ---------- Világos / sötét kapcsoló ----------
    Sín 64×32 px, gomb 28 px. Az ikonok cellája 32 px széles, középpontjuk 16 és 48 px;
@@ -441,9 +451,13 @@ html.ms-theme-fade *::after {
   ms-theme-toggle.ms-theme-toggle--header { display: none; }
 }
 .ms-drawer-theme { padding: 12px 0 8px; margin-bottom: 8px; border-bottom: 1px solid var(--ms-border); }
-.ms-header-logo { height: 34px; width: auto; max-width: 100%; filter: none !important; }
+.ms-wordmark--header { font-size: 30px; }
+/* Footer is dark in both modes: the lime of the highlighted buttons */
+.ms-footer .ms-wordmark { color: var(--ms-cta); }
+/* Logo block (e.g. password page) falls back to the brand name as text */
+.logo-block .jumbo-text-line { color: var(--ms-link); }
 @media (max-width: 749px) {
-  .ms-header-logo { height: 30px; }
+  .ms-wordmark--header { font-size: 25px; }
 }
 
 /* ==========================================================================

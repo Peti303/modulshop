@@ -12,7 +12,7 @@
     "header": {
       "type": "ms-page-header",
       "settings": {
-        "eyebrow": "Modulshop",
+        "eyebrow": "Module",
         "title": "",
         "intro": "",
         "show_breadcrumb": true,
@@ -27,8 +27,8 @@
           "type": "feature",
           "settings": {
             "icon": "chip",
-            "title": "Több mint 1800 termék",
-            "text": "<p>Mikrovezérlők, szenzor- és egyéb modulok, kijelzők, átalakítók, műszerek, alkatrészek és DIY készletek.</p>",
+            "title": "Több mint 1500 termék",
+            "text": "<p>Mikrovezérlők, szenzorok és modulok, kijelzők, tápegységek, műszerek, alkatrészek és DIY készletek egy helyen.</p>",
             "link_label": "Összes termék",
             "link": "/collections/all"
           }
@@ -38,7 +38,7 @@
           "settings": {
             "icon": "wrench",
             "title": "Saját fejlesztésű termékek",
-            "text": "<p>Műszerdobozok és DIY készletek, amelyeket mi magunk tervezünk és készítünk.</p>",
+            "text": "<p>Műszerdobozok és DIY készletek, amelyeket saját mérnökcsapatunk tervez és állít össze.</p>",
             "link_label": "Saját termékeink",
             "link": "/collections/sajat-termekeink"
           }
@@ -48,7 +48,7 @@
           "settings": {
             "icon": "pin",
             "title": "Budapesti raktár és átvételi pont",
-            "text": "<p>1078 Budapest, Nefelejcs utca 43. Az online rendelés a visszaigazoló e-mail után azonnal átvehető.</p>",
+            "text": "<p>1075 Budapest, Minta utca 12. Az online rendelés a visszaigazoló e-mail után átvehető.</p>",
             "link_label": "",
             "link": ""
           }
@@ -58,7 +58,7 @@
           "settings": {
             "icon": "star",
             "title": "Vásárlói javaslatok",
-            "text": "<p>Már több mint 50 olyan termék került a kínálatba, amelyet vásárlóink javasoltak.</p>",
+            "text": "<p>Hiányzik valami a kínálatból? Írd meg nekünk: a választékot rendszeresen bővítjük a vásárlói javaslatok alapján.</p>",
             "link_label": "",
             "link": ""
           }
@@ -88,9 +88,9 @@
         "compact_top": true,
         "show_card": true,
         "card_title": "Kérdésed van?",
-        "card_text": "<p>Írj vagy telefonálj nekünk, szívesen segítünk.</p>",
-        "phone": "+36 70 944 7641",
-        "email": "info@modulshop.hu",
+        "card_text": "<p>Írj nekünk a kapcsolati űrlapon, szívesen segítünk.</p>",
+        "phone": "",
+        "email": "",
         "button_label": "Kapcsolat",
         "button_link": "/pages/kapcsolat"
       }
@@ -101,8 +101,8 @@
         "eyebrow": "",
         "title": "Nem találod, amit keresel?",
         "text": "<p>Írd meg nekünk, milyen termékre van szükséged.</p>",
-        "phone": "+36 70 944 7641",
-        "email": "info@modulshop.hu",
+        "phone": "",
+        "email": "",
         "button_label": "Kapcsolat",
         "button_link": "/pages/kapcsolat",
         "button2_label": "",
