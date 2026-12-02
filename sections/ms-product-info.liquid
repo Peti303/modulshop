@@ -1,4 +1,4 @@
-{%- comment -%} Modulshop – termékoldal alsó része: leírás + adatok {%- endcomment -%}
+{%- comment -%} Module – termékoldal alsó része: leírás + adatok {%- endcomment -%}
 {%- liquid
   assign s = section.settings
   assign variant = product.selected_or_first_available_variant
@@ -41,10 +41,14 @@
         <div class="ms-panel ms-pinfo__panel ms-pinfo__help">
           <h2 class="ms-heading ms-pinfo__title">{{ s.help_title | escape }}</h2>
           {%- if s.help_text != blank -%}<p>{{ s.help_text | escape }}</p>{%- endif -%}
+          {%- if s.phone != blank or s.email != blank -%}
           <p class="ms-pinfo__contact">
             {%- if s.phone != blank -%}<a class="ms-mono" href="tel:{{ s.phone | remove: ' ' }}">{{ s.phone | escape }}</a>{%- endif -%}
             {%- if s.email != blank -%}<a href="mailto:{{ s.email | escape }}">{{ s.email | escape }}</a>{%- endif -%}
           </p>
+          {%- else -%}
+          <p class="ms-pinfo__contact"><a href="{{ routes.root_url | append: 'pages/kapcsolat' | replace: '//', '/' }}">Írj nekünk a kapcsolati űrlapon</a></p>
+          {%- endif -%}
         </div>
       {%- endif -%}
     </aside>
@@ -153,9 +157,9 @@
     { "type": "text", "id": "returns", "label": "Visszaküldés", "default": "30 nap, kérdés nélkül" },
     { "type": "header", "content": "Segítség" },
     { "type": "text", "id": "help_title", "label": "Cím", "default": "Kérdésed van a termékről?" },
-    { "type": "text", "id": "help_text", "label": "Szöveg", "default": "Hívj vagy írj, segítünk kiválasztani a megfelelő alkatrészt." },
-    { "type": "text", "id": "phone", "label": "Telefonszám", "default": "+36 70 944 7641" },
-    { "type": "text", "id": "email", "label": "E-mail-cím", "default": "info@modulshop.hu" }
+    { "type": "text", "id": "help_text", "label": "Szöveg", "default": "Írj nekünk, és segítünk kiválasztani a megfelelő alkatrészt." },
+    { "type": "text", "id": "phone", "label": "Telefonszám" },
+    { "type": "text", "id": "email", "label": "E-mail-cím" }
   ],
   "presets": [{ "name": "MS · termékleírás" }]
 }

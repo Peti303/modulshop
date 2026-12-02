@@ -1,5 +1,5 @@
 {%- comment -%}
-  Modulshop – readable article layout for page.content
+  Module – readable article layout for page.content
   Optional aside: table of contents (built from the page's h2 headings) and a sticky contact card.
 {%- endcomment -%}
 {%- liquid
@@ -49,6 +49,7 @@
               {%- if section.settings.card_text != blank -%}
                 <div class="ms-page-content__card-text">{{ section.settings.card_text }}</div>
               {%- endif -%}
+              {%- if section.settings.phone != blank or section.settings.email != blank -%}
               <ul class="ms-page-content__contact" role="list">
                 {%- if section.settings.phone != blank -%}
                   <li>
@@ -63,6 +64,7 @@
                   </li>
                 {%- endif -%}
               </ul>
+              {%- endif -%}
               {%- if section.settings.button_label != blank -%}
                 <a class="ms-btn ms-btn--primary ms-page-content__btn" href="{{ section.settings.button_link | default: '#' }}">
                   {{- section.settings.button_label | escape -}}
@@ -388,9 +390,9 @@
     { "type": "header", "content": "Kapcsolat-kártya" },
     { "type": "checkbox", "id": "show_card", "label": "Kapcsolat-kártya megjelenítése", "default": true },
     { "type": "text", "id": "card_title", "label": "Kártya címe", "default": "Kérdésed van?" },
-    { "type": "richtext", "id": "card_text", "label": "Kártya szövege", "default": "<p>Írj vagy telefonálj nekünk, szívesen segítünk.</p>" },
-    { "type": "text", "id": "phone", "label": "Telefon", "default": "+36 70 944 7641" },
-    { "type": "text", "id": "email", "label": "E-mail", "default": "info@modulshop.hu" },
+    { "type": "richtext", "id": "card_text", "label": "Kártya szövege", "default": "<p>Írj nekünk a kapcsolati űrlapon, szívesen segítünk.</p>" },
+    { "type": "text", "id": "phone", "label": "Telefon" },
+    { "type": "text", "id": "email", "label": "E-mail" },
     { "type": "text", "id": "button_label", "label": "Gomb felirata", "default": "Kapcsolat" },
     { "type": "text", "id": "button_link", "label": "Gomb linkje", "default": "/pages/kapcsolat", "info": "Pl. /pages/kapcsolat vagy teljes webcím" }
   ],

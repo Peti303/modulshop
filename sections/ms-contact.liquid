@@ -1,8 +1,8 @@
-{%- comment -%} Modulshop – contact page: contact cards + Shopify contact form {%- endcomment -%}
+{%- comment -%} Module – contact page: contact cards + Shopify contact form {%- endcomment -%}
 {%- liquid
   assign form_id = 'ms-contact-form-' | append: section.id
   assign tel = section.settings.phone | remove: ' ' | remove: '/' | remove: '-'
-  assign map_q = section.settings.map_query | default: section.settings.address | strip_html | url_encode
+  assign map_q = section.settings.map_query | strip_html | url_encode
 -%}
 <section class="ms-section ms-contact" aria-labelledby="ms-contact-{{ section.id }}">
   <div class="ms-container">
@@ -29,11 +29,13 @@
               {%- if section.settings.directions != blank -%}
                 <div class="ms-contact__muted">{{ section.settings.directions }}</div>
               {%- endif -%}
+              {%- if section.settings.map_query != blank -%}
               <a class="ms-link ms-contact__map" href="https://www.google.com/maps/search/?api=1&query={{ map_q }}" target="_blank" rel="noopener">
                 Megnyitás a Google Térképen
                 {%- render 'ms-icon', name: 'arrow-right', size: 18 -%}
                 <span class="ms-visually-hidden">(új lapon nyílik meg)</span>
               </a>
+              {%- endif -%}
             </div>
           </div>
         {%- endif -%}
@@ -471,33 +473,31 @@
     { "type": "text", "id": "title", "label": "Cím" },
     { "type": "richtext", "id": "text", "label": "Szöveg" },
     { "type": "header", "content": "Elérhetőségek" },
-    { "type": "richtext", "id": "address", "label": "Átvételi pont címe", "default": "<p>1078 Budapest, Nefelejcs utca 43.</p>" },
+    { "type": "richtext", "id": "address", "label": "Átvételi pont címe", "default": "<p>1075 Budapest, Minta utca 12.</p>" },
     {
       "type": "richtext",
       "id": "directions",
-      "label": "Bejárat, útbaigazítás",
-      "default": "<p>Bejárat a Marek József utca felől. Fehér műanyag ajtó, szuterén.</p>"
+      "label": "Bejárat, útbaigazítás"
     },
     {
       "type": "text",
       "id": "map_query",
       "label": "Google Térkép keresőkifejezés",
-      "default": "1078 Budapest, Nefelejcs utca 43.",
-      "info": "Üresen hagyva az átvételi pont címe."
+      "info": "Üresen hagyva a térképlink nem jelenik meg."
     },
     {
       "type": "richtext",
       "id": "hours",
       "label": "Nyitvatartás",
-      "default": "<p>Hétfő – péntek: 8:00 – 18:00</p><p>Szombat – vasárnap: 10:00 – 16:00</p>"
+      "default": "<p>Hétfő – péntek: 9:00 – 17:00</p><p>Szombat: 10:00 – 14:00</p><p>Vasárnap: zárva</p>"
     },
-    { "type": "text", "id": "phone", "label": "Telefon", "default": "+36 70 944 7641" },
-    { "type": "text", "id": "email", "label": "E-mail", "default": "info@modulshop.hu" },
+    { "type": "text", "id": "phone", "label": "Telefon" },
+    { "type": "text", "id": "email", "label": "E-mail" },
     {
       "type": "richtext",
       "id": "note",
       "label": "Megjegyzés",
-      "default": "<p>Az átvételi ponton csak az online leadott rendeléseket tudjuk kiadni. Helyszíni vásárlásra nincs lehetőség.</p>"
+      "default": "<p>Az átvételi ponton az online leadott, visszaigazolt rendeléseket adjuk ki.</p>"
     },
     { "type": "header", "content": "Űrlap" },
     { "type": "text", "id": "form_title", "label": "Űrlap címe", "default": "Írj nekünk" },

@@ -28,14 +28,14 @@
           "settings": {
             "icon": "box",
             "title": "Csomagautomatába",
-            "text": "Jelenleg ez a legnépszerűbb és legolcsóbb."
+            "text": "A legkedvezőbb és leggyorsabb megoldás."
           }
         },
         "rate_2": {
           "type": "rate",
           "settings": {
             "carrier": "Foxpost",
-            "price": "1250 Ft",
+            "price": "1 190 Ft",
             "note": ""
           }
         },
@@ -43,7 +43,7 @@
           "type": "rate",
           "settings": {
             "carrier": "MPL",
-            "price": "1250 Ft",
+            "price": "1 190 Ft",
             "note": ""
           }
         },
@@ -51,7 +51,7 @@
           "type": "rate",
           "settings": {
             "carrier": "GLS",
-            "price": "1 300 Ft",
+            "price": "1 290 Ft",
             "note": ""
           }
         },
@@ -67,7 +67,7 @@
           "type": "rate",
           "settings": {
             "carrier": "MPL",
-            "price": "1700 Ft",
+            "price": "1 590 Ft",
             "note": ""
           }
         },
@@ -75,7 +75,7 @@
           "type": "rate",
           "settings": {
             "carrier": "GLS",
-            "price": "1950 Ft",
+            "price": "1 790 Ft",
             "note": ""
           }
         },
@@ -91,7 +91,7 @@
           "type": "rate",
           "settings": {
             "carrier": "Posta",
-            "price": "1400 Ft",
+            "price": "1 390 Ft",
             "note": ""
           }
         },
@@ -99,7 +99,7 @@
           "type": "rate",
           "settings": {
             "carrier": "GLS",
-            "price": "2000 Ft",
+            "price": "1 890 Ft",
             "note": ""
           }
         }
@@ -119,13 +119,13 @@
       "settings": {
         "eyebrow": "",
         "title": "Szállítási díjak",
-        "text": "<p>Minden nagyobb futárcéggel szerződésben állunk: MPL, GLS, Foxpost (Packeta).</p>",
+        "text": "<p>Az MPL, a GLS és a Foxpost szállítja a csomagjainkat – válaszd a számodra legkényelmesebbet.</p>",
         "surface": false,
         "pickup_title": "Személyes átvétel",
         "pickup_price": "Ingyenes",
-        "pickup_text": "<p>1078 Budapest, Nefelejcs utca 43. (Bejárat a Marek József utca felől.)</p><p>A rendelésed leadása után nyitvatartási időben azonnal jöhetsz a termékekért.</p>",
+        "pickup_text": "<p>1075 Budapest, Minta utca 12.</p><p>Az online leadott rendelésedet a visszaigazoló e-mail után nyitvatartási időben átveheted.</p>",
         "show_free_shipping": false,
-        "footnote": "<p>A termékek árai az általános forgalmi adót tartalmazó bruttó árak. A vételár nem tartalmazza a kiszállítás, csomagküldés, illetve utánvét költségét.</p>"
+        "footnote": "<p>A feltüntetett árak bruttó árak, az áfát tartalmazzák. A szállítási díjat a pénztárban, a rendelés véglegesítése előtt látod.</p>"
       }
     },
     "main": {
@@ -137,9 +137,9 @@
         "compact_top": true,
         "show_card": true,
         "card_title": "Kérdésed van?",
-        "card_text": "<p>Írj vagy telefonálj nekünk, szívesen segítünk.</p>",
-        "phone": "+36 70 944 7641",
-        "email": "info@modulshop.hu",
+        "card_text": "<p>Írj nekünk a kapcsolati űrlapon, szívesen segítünk.</p>",
+        "phone": "",
+        "email": "",
         "button_label": "Kapcsolat",
         "button_link": "/pages/kapcsolat"
       }

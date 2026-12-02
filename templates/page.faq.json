@@ -14,7 +14,7 @@
       "settings": {
         "eyebrow": "",
         "title": "",
-        "intro": "<p>Nem találod a választ? Írj nekünk az <a href=\"mailto:info@modulshop.hu\">info@modulshop.hu</a> címre.</p>",
+        "intro": "<p>Nem találod a választ? Írj nekünk a <a href=\"/pages/kapcsolat\">kapcsolati űrlapon</a>, és hamarosan válaszolunk.</p>",
         "show_breadcrumb": true,
         "style": "soft",
         "alignment": "left"
@@ -33,23 +33,23 @@
           "type": "question",
           "settings": {
             "question": "A feltüntetett ár bruttó vagy nettó?",
-            "answer": "<p>Az árak bruttóban értendők, tartalmazzák az ÁFÁ-t.</p>",
+            "answer": "<p>Minden ár bruttó, vagyis tartalmazza az áfát.</p>",
             "open": true
           }
         },
         "question_3": {
           "type": "question",
           "settings": {
-            "question": "Elérhető-e a termék, amit rendelni szeretnék?",
-            "answer": "<p>A terméklapon az elérhetőség mellett látható, hogy az adott termékből aktuálisan mennyi van készleten. Ez az érték mindig a raktár aktuális számait mutatja, ennél több vagy kevesebb nem érhető el a termékből. Ha a vásárolni kívánt mennyiség elérhető a készleten, a kiszállítás 1–4 munkanapon belül megtörténik.</p><p>Ha a termék nincs készleten, „értesítés” státuszban van. Ilyenkor e-mail-értesítést kérhetsz, és automatikusan értesítünk a megadott e-mail-címen, amint a termék beérkezett.</p>",
+            "question": "Honnan tudom, hogy a termék raktáron van?",
+            "answer": "<p>A termékoldalon a készletjelző mutatja, hogy a termék raktáron van-e, és nagyjából hány darab érhető el. A készlet a rendelésekkel együtt, valós időben frissül.</p><p>Ha egy termék elfogyott, kérhetsz e-mail-értesítést, és szólunk, amint újra elérhető.</p>",
             "open": false
           }
         },
         "question_4": {
           "type": "question",
           "settings": {
-            "question": "Nem találom a keresett terméket. Miért?",
-            "answer": "<p>Készletünk folyamatosan bővül. Az <a href=\"mailto:info@modulshop.hu\">info@modulshop.hu</a> e-mail-címre várunk minden termékekkel kapcsolatos ajánlást. A webshop kínálatába már több mint 50 olyan termék került fel, amelyet vásárlóink ajánlottak.</p>",
+            "question": "Nem találom a keresett terméket. Mit tegyek?",
+            "answer": "<p>Próbáld meg a keresőt cikkszámmal vagy a termék típusjelével (pl. „DHT22” vagy „MD-1029”). Ha így sem találod, írd meg nekünk a <a href=\"/pages/kapcsolat\">kapcsolati űrlapon</a> – a kínálatot rendszeresen bővítjük a vásárlói javaslatok alapján.</p>",
             "open": false
           }
         },
@@ -57,7 +57,7 @@
           "type": "question",
           "settings": {
             "question": "Van lehetőség előrendelésre?",
-            "answer": "<p>Természetesen igen. Egyedi megkereséseket az <a href=\"mailto:info@modulshop.hu\">info@modulshop.hu</a> e-mail-címen fogadunk.</p><p>Iskolák és cégek nagy értékű rendelései esetén egyedi mennyiségi kedvezményeket biztosítunk! Részletek: <a href=\"/pages/iskolaknak-es-cegeknek\">Iskoláknak és cégeknek</a></p>",
+            "answer": "<p>Igen. Előrendelési és egyedi kéréseidet a <a href=\"/pages/kapcsolat\">kapcsolati űrlapon</a> várjuk.</p><p>Iskoláknak és cégeknek nagyobb tételeknél mennyiségi kedvezményt adunk. Részletek: <a href=\"/pages/iskolaknak-es-cegeknek\">Iskoláknak és cégeknek</a></p>",
             "open": false
           }
         },
@@ -70,8 +70,8 @@
         "question_7": {
           "type": "question",
           "settings": {
-            "question": "Mennyi idő alatt kapom meg a megrendelt terméket?",
-            "answer": "<p>Ha a termék elérhető a raktárunkban, a rendelés leadását követő 1–4 munkanapon belül kiszállítjuk.</p><p>Az „értesítés” státuszú termékek átlagosan 14–45 nap alatt érkeznek be.</p>",
+            "question": "Mennyi idő alatt kapom meg a rendelésemet?",
+            "answer": "<p>A hétköznap 10:00-ig leadott rendelést még aznap átadjuk a futárnak, így általában 1–2 munkanapon belül megérkezik.</p><p>Előrendelt termékeknél a várható beérkezést a visszaigazolásban jelezzük.</p>",
             "open": false
           }
         },
@@ -79,15 +79,15 @@
           "type": "question",
           "settings": {
             "question": "Van lehetőség személyes átvételre?",
-            "answer": "<p>Igen! A rendelés leadása után a megadott e-mail-címre visszaigazoló üzenet érkezik. Ezt követően a rendelés azonnal átvehető a raktárunkban, az átvételi ponton azonnal csomagolunk:</p><p><strong>1078 Budapest, VII. Nefelejcs utca 43. (Bejárat a Marek József utca felől)</strong></p><p>Hétfő – péntek: 08:00 – 18:00<br>Szombat – vasárnap: 10:00 – 16:00</p>",
+            "answer": "<p>Igen. A rendelés visszaigazolása után a csomagot nyitvatartási időben átveheted budapesti átvételi pontunkon:</p><p><strong>1075 Budapest, Minta utca 12.</strong></p><p>Hétfő – péntek: 9:00 – 17:00<br>Szombat: 10:00 – 14:00<br>Vasárnap: zárva</p>",
             "open": false
           }
         },
         "question_9": {
           "type": "question",
           "settings": {
-            "question": "Helyszínen vásárolhatok?",
-            "answer": "<p>Nem. A Modulshop csak webáruházként üzemel, helyszíni vásárlásra sajnos nincs lehetőség.</p>",
+            "question": "Helyszínen is vásárolhatok?",
+            "answer": "<p>Az átvételi ponton az online leadott rendeléseket adjuk ki. Rendelj a webáruházban, és a visszaigazolás után már jöhetsz is a csomagért.</p>",
             "open": false
           }
         },
@@ -100,8 +100,8 @@
         "question_11": {
           "type": "question",
           "settings": {
-            "question": "Jár garancia a megvásárolt árucikkekhez?",
-            "answer": "<p>Igen. Termékeink mindegyikére 1 éves garanciát vállalunk!</p><p>A garancia érvényét veszti, ha a hiba a termék nem szakértő vagy nem rendeltetésszerű használata miatt keletkezett.</p><p>Részletek: <a href=\"/pages/garancia-es-visszakuldes\">Garancia és visszaküldés</a></p>",
+            "question": "Jár garancia a megvásárolt termékekhez?",
+            "answer": "<p>Igen, minden termékre 1 év garanciát vállalunk, és 30 napon belül indoklás nélkül visszaküldheted, amit rendeltél.</p><p>A garancia nem terjed ki a nem rendeltetésszerű használatból (pl. túlfeszültség, hibás bekötés) eredő károkra.</p><p>Részletek: <a href=\"/pages/garancia-es-visszakuldes\">Garancia és visszaküldés</a></p>",
             "open": false
           }
         }
@@ -126,9 +126,9 @@
         "surface": false,
         "show_cta": true,
         "cta_title": "Nem találod a választ?",
-        "cta_text": "<p>Írj vagy telefonálj nekünk, szívesen segítünk.</p>",
-        "phone": "+36 70 944 7641",
-        "email": "info@modulshop.hu",
+        "cta_text": "<p>Írj nekünk a kapcsolati űrlapon, szívesen segítünk.</p>",
+        "phone": "",
+        "email": "",
         "button_label": "Kapcsolat",
         "button_link": "/pages/kapcsolat"
       }

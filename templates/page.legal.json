@@ -14,7 +14,7 @@
       "settings": {
         "eyebrow": "",
         "title": "",
-        "intro": "",
+        "intro": "<p>Minta szöveg – a Module demó webáruház jogi oldala. Nem valós cég adatai, nem minősül jogi dokumentumnak.</p>",
         "show_breadcrumb": true,
         "style": "soft",
         "alignment": "left"
@@ -29,9 +29,9 @@
         "compact_top": false,
         "show_card": false,
         "card_title": "Kérdésed van?",
-        "card_text": "<p>Írj vagy telefonálj nekünk, szívesen segítünk.</p>",
-        "phone": "+36 70 944 7641",
-        "email": "info@modulshop.hu",
+        "card_text": "<p>Írj nekünk a kapcsolati űrlapon, szívesen segítünk.</p>",
+        "phone": "",
+        "email": "",
         "button_label": "Kapcsolat",
         "button_link": "/pages/kapcsolat"
       }
